@@ -24,4 +24,12 @@
 <br/>
 <br/>
 <br/>
+- _**Estimates**_
+- Estimates of User Stories and Tasks are in the unit of **Person Days (PD)**, each Person Day translates to **5 hours**. This assumes that the person is fully concentrated on the task and is not doing anything else.
+- The lowest estimate is **0.5 PD**. (Half day work)
+- The reason we use blocks of time instead of directly estimating the number of hours is because software is notoriously difficult to estimate. Working with blocks gives us a better idea of the *relative complexity* of each task instead of focusing too much on fine-grained estimates.
+- Usually User Stories are estimated in *Person Weeks (PW)* instead of Person Days, but I think our project should be small enough to use Person Days for now. We can modify our strategy later on if needed.
+<br/>
+<br/>
+<br/>
 This is a brief introduction of the *project management strategy* we will use for this project. This is by no means an exhaustive list, but should be enough to get people started.
