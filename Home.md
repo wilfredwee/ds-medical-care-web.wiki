@@ -5,7 +5,7 @@
 <br/>
 <br/>
 <br/>
-- _**User Stories**- are components that are needed to be delivered in order to deliver on the Milestone. It is in the form of "As a [someone], I want/need to [do something]".
+- _**User Stories**_ are components that are needed to be delivered in order to deliver on the Milestone. It is in the form of "As a [someone], I want/need to [do something]".
 - We define expectations in User Stories such as UX, data model, implementation strategy etc.
 - Each User Story should contain one or more Tasks (or Dev Tasks).
 - During the course of development, it is natural to receive feedback and iterate on the expectations in the User Stories, adding more Tasks as required.
