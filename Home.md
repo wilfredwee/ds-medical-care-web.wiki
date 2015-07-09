@@ -1,6 +1,6 @@
 # Navigating Issues (and Understanding Agile a little)
 
-- _**Milestones**_ are big-picture **must delivers** that should be tagged  with a completion date. Because software, like most projects (perhaps more so) are unpredictable, the completion date serves as a *guiding principle* that is malleable instead of being super final.
+- _**Milestones**_ are big-picture **deliverables** that should be tagged  with a completion date. Because software, like most projects (perhaps more so) are unpredictable, the completion date serves as a *guiding principle* that is malleable instead of being super final.
 - Here, we split Milestones up, 1 for User Stories and another for Tasks (will be explained below).
 <br/>
 <br/>
